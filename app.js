@@ -1,5 +1,5 @@
 const projects=[
-['SK hynix FGS','ENTERPRISE SYSTEM UI','2026',['DESIGN'],'purple','ENTERPRISE<br>UI DESIGN','HDS 기준 UI 가이드와 공통 컴포넌트를 설계했습니다. 메뉴·버튼·Input·Modal부터 Layout·Spacing·Radius까지, 일관된 기업 시스템 UI를 위한 디자인 기준을 정리했습니다.','Figma · UI Design · Design Guideline'],
+['SK hynix mEWM','ENTERPRISE SYSTEM UI','2026',['DESIGN'],'purple','ENTERPRISE<br>UI DESIGN','HDS 기준 UI 가이드와 공통 컴포넌트를 설계했습니다. 메뉴·버튼·Input·Modal부터 Layout·Spacing·Radius까지, 일관된 기업 시스템 UI를 위한 디자인 기준을 정리했습니다.','Figma · UI Design · Design Guideline'],
 ['정이조 어학원 CYJ','ACADEMY WEBSITE & MANAGEMENT SYSTEM','2025 — 2026',['DESIGN','PUBLISHING'],'office','PUBLIC WEBSITE<br>+ MANAGEMENT','사용자 웹사이트와 학원관리시스템의 디자인·퍼블리싱을 각각 100% 수행했습니다. 모바일 오피스 UI, 신규 화면, 기존 UI 개선과 유지보수까지 서비스 전반을 연결했습니다.','Spring Boot 3 / Thymeleaf 환경의 UI 퍼블리싱'],
 ['ASIANA OPMS','OPERATION MANAGEMENT SYSTEM','2023',['PUBLISHING'],null,'OPMS<br>UI PUBLISHING','운영관리시스템 대상 화면 전체의 UI 퍼블리싱을 전담했습니다. Vue3 / Vite 환경에서 화면과 컴포넌트를 구현하고 개발팀과 협업하여 적용했습니다.','Vue3 · Vite · Web Publishing'],
 ['LSE OMS','OPERATION MANAGEMENT SYSTEM','2025',['PUBLISHING'],null,'OMS<br>IMPLEMENTATION','운영관리시스템 대상 화면 전체의 마크업·퍼블리싱을 전담했습니다. 기업 운영 환경에 맞춰 UI를 구현하고 개발팀과 화면 적용 및 UI 대응을 진행했습니다.','Web Publishing · Developer Collaboration'],
