@@ -38,4 +38,4 @@
 @supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.sk,.sk-panel{animation:sk-in linear both;animation-timeline:view();animation-range:entry 0% entry 45%}@keyframes sk-in{from{opacity:0;translate:0 36px}}}}
 @media(max-width:1000px){.sk-grid,.sk-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.sk-split{grid-template-columns:1fr}}
 @media(max-width:640px){.sk-head{display:block;margin-bottom:40px}.sk-legend{margin-top:26px}.sk-group{margin-top:48px}.sk-group>h3 span{display:block;margin:6px 0 0}.sk-grid,.sk-grid.four,.sk-quality{grid-template-columns:1fr}.sk,.sk.glass{padding:22px}.sk-panel{padding:24px}.sk-count{min-height:200px}}
-@media print{.skills{background:#120b24}.sk,.sk-panel{animation:none;break-inside:avoid}}
+@media print{.skills{background:#120b24}.sk,.sk-panel{animation:none;break-inside:avoid}}.cy{font-weight:inherit}
